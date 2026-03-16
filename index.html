@@ -389,9 +389,47 @@
                             <i class="far fa-envelope text-highlight text-2xl mr-4"></i>
                             <a href="mailto:tuenallsop@gmail.com" class="text-gray-300 hover:text-highlight transition">tuenallsop@gmail.com</a>
                         </div>
+						    <div class="flex items-center justify-center">
+                            <i class="far fa-envelope text-highlight text-2xl mr-4"></i>
+                            <a href="mailto:tuenallsop@tutanota.com" class="text-gray-300 hover:text-highlight transition">tuenallsop@tutanota.com</a>
+                        </div>
                         <div class="flex items-center justify-center">
                             <i class="fab fa-linkedin text-highlight text-2xl mr-4"></i>
                             <a href="https://linkedin.com/in/tuenallsop" target="_blank" class="text-gray-300 hover:text-highlight transition">linkedin.com/in/tuenallsop/</a>
+                        </div>
+							<div class="flex items-center justify-center">
+   								 <i class="fab fa-lock text-highlight text-2xl mr-4"></i>
+   								 <a href="#" onclick="copyPGPKey(); return false;" class="text-gray-300 hover:text-highlight transition cursor-pointer">pgp encryption key</a>
+						</div>
+
+						<script>
+						function copyPGPKey() {
+	const pgpKey = `-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mEkFabhoqRYAAAA/AytlcQHHVLEaACnI9gEeo+2MEqPGFAiWf1lNGQkfzy0syBeh
+0M6H6GobdNSzDxJSWXOd8O3eW5jZE3ulM80AtCR0dWVuYWxsc29wIDx0dWVuYWxs
+c29wQHR1dGFub3RhLmNvbT6IxwUTFgoARyIhBUjBSZ7479V9fIP4h9P37B6s7rjy
+ly1xcgziWTPHiHdPBQJpuGipAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheA
+AAAIXAHIjPOTnk01C3UYqvKxVZEsuukUNS8d3hSY5GlO3LojKMY54NhFIowZu1yA
+aRGNna+H76lu2gD3zJ8AAcdkwa5ndETCjEdvXy0K5K9XsWD+z8G2CFj83Y4uneyl
+be6FMEwI7TsjbfDp8feDaV056W9dXk1nOwC4TAVpuGipEgAAAEIDK2VvAb49kwlq
+vmY2nQiT65PjJJdTIzqf6uxqaK7x5fGhpi9tyi2g3JJJHXXIEm87UGGm/ppJZ5Yl
+nGvj+wMBCgmIrAUYFgoALCIhBUjBSZ7479V9fIP4h9P37B6s7rjyly1xcgziWTPH
+iHdPBQJpuGipAhsMAABH4QHGIh9F7Vkzxmkca3fioJvcaCFfANDQgSZhP8wdAiwd
+fe/nxWsNDU731CaYGNfbLQiWKpsiOAz3sguAAciDnGpXuLRT6N3nOiBO7y2SJaaF
+/Ra/aLyg3pkXXXKGJpfiUtjDUXIbmXpFTD2iat+IhGICku+yLwA=
+=QBSd
+-----END PGP PUBLIC KEY BLOCK-----
+`;
+    
+    navigator.clipboard.writeText(pgpKey).then(() => {
+        alert("PGP key copied to clipboard!");
+    }).catch(() => {
+        // Fallback for older browsers
+        window.prompt("Copy this PGP key:", pgpKey);
+    });
+}
+</script>
                         </div>
                     </div>
                 </div>
