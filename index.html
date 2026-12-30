@@ -1,520 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico"> 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tuen Allsop | Videography & Editing</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#191e24',
-                        secondary: '#212a34',
-                        accent: '#c2185b',
-                        highlight: '#00bcd4',
-                    },
-                    height: {
-                        'screen-80': '80vh',
-                        'screen-90': '90vh',
-                    },
-                    animation: {
-                        float: 'float 6s ease-in-out infinite',
-                        fadeIn: 'fadeIn 1s ease-in forwards',
-                    },
-                    keyframes: {
-                        float: {
-                          '0%, 100%': { transform: 'translateY(0)' },
-                          '50%': { transform: 'translateY(-20px)' },
-                        },
-                        fadeIn: {
-                            '0%': { opacity: '0' },
-                            '100%': { opacity: '1' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Montserrat', sans-serif;
-            background-color: #0d1117;
-            color: #e0e0e0;
-            overflow-x: hidden;
-        }
-        
-        .hero-text {
-            font-family: 'Playfair Display', serif;
-        }
-        
-        .play-btn:hover .play-icon {
-            transform: scale(1.2);
-        }
-        
-        .portfolio-card {
-            transition: transform 0.4s ease, box-shadow 0.4s ease;
-            overflow: hidden;
-        }
-        
-        .portfolio-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 25px 50px -12px rgba(0, 188, 212, 0.25);
-        }
-        
-        .portfolio-card img {
-            transition: transform 0.5s ease;
-        }
-        
-        .portfolio-card:hover img {
-            transform: scale(1.05);
-        }
-        
-        .gradient-border {
-            position: relative;
-        }
-        
-        .gradient-border::before {
-            content: '';
-            position: absolute;
-            top: -1px;
-            left: -1px;
-            right: -1px;
-            bottom: -1px;
-            background: linear-gradient(45deg, #c2185b, #00bcd4, #3a1c71);
-            border-radius: 10px;
-            z-index: -1;
-        }
-        
-        .section-title:after {
-            content: '';
-            display: block;
-            width: 80px;
-            height: 4px;
-            background: linear-gradient(to right, #c2185b, #00bcd4);
-            margin: 10px auto 0;
-        }
-        
-        input, textarea {
-            background: rgba(255, 255, 255, 0.07);
-            border: none;
-            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
-            border-radius: 0;
-            color: #fff !important;
-        }
-        
-        input:focus, textarea:focus {
-            background: rgba(255, 255, 255, 0.1);
-            border-bottom: 2px solid #00bcd4;
-            box-shadow: none !important;
-        }
-        
-        .custom-shape-divider-bottom {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            overflow: hidden;
-            line-height: 0;
-            transform: rotate(180deg);
-        }
+<html lang="en" id="html" style="background-color: rgb(255, 255, 255); margin: 0px; padding: 0px; width: 100%;"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+<base target="_self">
 
-        .custom-shape-divider-bottom svg {
-            position: relative;
-            display: block;
-            width: calc(100% + 1.3px);
-            height: 50px;
-        }
 
-        .custom-shape-divider-bottom .shape-fill {
-            fill: #0d1117;
-        }
-    </style>
+<style>
+		.nav-link { text-decoration: none; color: rgb(33, 33, 33); font-weight: 500; }
+
+		.project-card { border: 1px solid rgb(222, 222, 222); border-radius: 8px; padding: 1rem; background-color: rgb(255, 255, 255); box-shadow: rgba(3, 3, 3, 0.09) 0px 2px 6px; transition: transform 0.2s; }
+
+		.project-card:hover { transform: translate(0px, -5px); }
+
+		.contact-link { margin: 0.5rem; display: inline-block; text-decoration: none; color: rgb(0, 102, 204); font-weight: 500; }
+
+		#html { background-color: rgb(255, 255, 255); margin: 0px; padding: 0px; }
+
+		#header { padding: 2rem; margin: 0px auto; max-width: 1000px; }
+
+		#body { margin: 0px; padding: 0px; font-family: sans-serif; color: rgb(158, 55, 0); background-color: rgb(213, 200, 200); min-height: 100vh; }
+
+		#left_title { font-size: 1.5rem; font-weight: bold; }
+
+		#nav_bar_section { justify-content: space-between; align-items: center; display: flex; padding: 1rem 0rem; }
+
+		#title_area { text-align: center; }
+
+		#about_title { font-size: 2rem; margin: 0rem 0rem 2rem; text-align: center; }
+
+		#about_paragraph { max-width: 700px; margin: 0px auto; line-height: 1.6; }
+
+		#about_section { margin: 4rem 0rem; }
+
+		#projects_section { margin: 4rem 0rem; }
+
+		#contact_title { font-size: 2rem; margin: 0rem 0rem 2rem; }
+
+		#contact_section { margin: 4rem 0rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
+
+		#github_link { padding: 1rem; }
+
+		#email_link { padding: 1rem; }
+
+		#linkedin_link { padding: 1rem; }
+
+		#contact_links { display: flex; flex-direction: row; justify-content: space-evenly; }
+
+		#header_inner { display: flex; gap: 1.5rem; justify-content: space-between; align-items: center; padding: 1rem 0rem; }
+
+		#project_cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+
+		#footer { text-align: center; padding: 2rem 0rem; color: rgb(153, 153, 153); font-size: 0.9rem; white-space: pre-wrap; }
+
+		
+
+		.image_with_description_component { padding: 1rem; display: flex; justify-content: center; align-items: center; flex-direction: column; }
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		
+
+		#element_ca3d03b5819e4cf4 { padding: 1rem; }
+
+		
+
+		
+
+		
+
+		#element_b431ac94e5584ad5 { padding: 1rem; }
+
+		
+
+		
+
+		#element_04948edb53af4e32 { padding: 1rem; }
+
+		
+
+		
+
+		
+
+		
+
+		#element_8d6c389db52d4e4d { max-width: 700px; margin: 0px auto; line-height: 1.6; }
+
+		
+</style>
 </head>
-<body class="relative">
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 py-4 bg-primary/90 backdrop-blur-sm transition-all duration-300">
-        <div class="container mx-auto px-4 flex justify-between items-center">
-            <div>
-                <a href="#" class="text-white text-2xl font-bold tracking-wider">
-                    <span class="text-accent">TUEN</span>ALLSOP
-                </a>
-            </div>
-            <div class="hidden md:flex items-center space-x-8">
-                <a href="#home" class="text-white hover:text-highlight transition">Home</a>
-                <a href="#portfolio" class="text-white hover:text-highlight transition">Portfolio</a>
-                <a href="#about" class="text-white hover:text-highlight transition">About</a>
-                <a href="#services" class="text-white hover:text-highlight transition">University Studies</a>
-                <a href="#contact" class="text-white hover:text-highlight transition">Contact</a>
-            </div>
-            <div class="md:hidden">
-                <button id="mobile-menu-button" class="text-white">
-                    <i class="fas fa-bars text-2xl"></i>
-                </button>
-            </div>
-        </div>
-        
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden fixed top-20 left-0 w-full bg-primary shadow-lg z-50">
-            <div class="flex flex-col py-4">
-                <a href="#home" class="py-3 px-8 text-white hover:bg-secondary">Home</a>
-                <a href="#portfolio" class="py-3 px-8 text-white hover:bg-secondary">Portfolio</a>
-                <a href="#about" class="py-3 px-8 text-white hover:bg-secondary">About</a>
-                <a href="#services" class="py-3 px-8 text-white hover:bg-secondary">Services</a>
-                <a href="#contact" class="py-3 px-8 text-white hover:bg-secondary">Contact</a>
-            </div>
-        </div>
-    </nav>
-    
-    <!-- Hero Section -->
-<section id="home" class="pt-24 h-screen flex items-center relative overflow-hidden">
-  <!-- Background blobs -->
-  <div class="absolute top-20 left-0 w-64 h-64 bg-accent/20 rounded-full filter blur-3xl"></div>
-  <div class="absolute bottom-10 right-20 w-80 h-80 bg-highlight/20 rounded-full filter blur-3xl"></div>
 
-  <div class="container mx-auto px-4 z-10 flex flex-col justify-center items-center h-full text-center">
-    <h1 class="hero-text text-5xl md:text-7xl font-bold text-white mb-4">
-      TUEN <span class="bg-gradient-to-r from-accent to-highlight bg-clip-text text-transparent">ALLSOP</span>
-    </h1>
-    <h2 class="text-xl md:text-3xl text-highlight font-medium mb-6">
-      Videography as an university graduate.
+<body id="body">
+
+<div id="header">
+
+<div id="nav_bar_section">
+    <div id="left_title">Tuen Allsop</div>
+    <div id="header_inner"><a id="about_link" class="nav-link">About
+        </a><a id="projects_link" class="nav-link">Projects
+        </a><a id="contact_link" class="nav-link">Contact
+        </a></div>
+</div>
+<div id="title_area">
+    <h1 id="greeting_title">Welcome to my website</h1>
+    <p id="title_description">Media and Film Student</p>
+</div>
+<div id="about_section">
+    <h2 id="about_title">About Me
     </h2>
-    <p class="text-gray-300 text-lg max-w-2xl mb-8">
-      Exploring the art of storytelling through video, editing, and visual creativity.
-    </p>
-    <div class="flex justify-center space-x-4">
-      <a href="#portfolio" class="px-8 py-3 bg-secondary border-2 border-highlight text-white rounded-full font-semibold hover:bg-highlight/20 transition">Works</a>
-      <a href="#contact" class="px-8 py-3 bg-secondary border-2 border-highlight text-white rounded-full font-semibold hover:bg-highlight/20 transition">Contact</a>
+    <p id="about_paragraph" class="image_with_description_component">From a young age I have had a passion for creation and filming. I pursued my degree in Media and Film because of this. During my time at university I have creatied short documentaries, had experience with audio engieneering and post production group work. I am proficient in software such as Premiere Pro, Photoshop, Davinci Resolve; as well as other software like FL studio and Reaper.<div id="image_with_description_700fcf75c65942f0" class="image_with_description_component"></div></p>
+<p id="element_8d6c389db52d4e4d" class="image_with_description_component">Video editing is one of my passions in life and it is something I enjoy with all my heart. The ability to create videos, ranging across different genres and types of videos is something I absoluitely enjoy.<div id="element_8ff5ef90276a4cdd" class="image_with_description_component"></div></p></div>
+<div id="projects_section">
+    <h2 id="projects_title">Projects</h2>
+    <div id="project_cards">
+        <div id="portfolio_card" class="project-card">
+            <h3 id="portfolio_title">Recreating soundscapes project</h3>
+            <p id="portfolio_description" class="">A Reimagining of "Arcane", audio from the ground up.</p>
+        <a id="element_ca3d03b5819e4cf4" class="contact-link" href="https://drive.google.com/file/d/1Sa4SigsOZvGKf1UlMdSJmOdaVzZqSXVF/view">Google Drive</a></div>
+        <div id="e_card" class="project-card">
+            <h3 id="e_title">Documentary Work</h3>
+            <p id="e_description">Created a short documentary about the game "Smash Brothers Melee".</p>
+        <a id="element_b431ac94e5584ad5" class="contact-link" href="https://youtu.be/c6pmS5auZmU">Youtube Link</a></div>
+        <div id="blog_card" class="project-card">
+            <h3 id="blog_title">Complete Portfolio</h3>
+            <p id="blog_description">The works I have created during my time at university.</p>
+        <a id="element_04948edb53af4e32" class="contact-link" href="https://drive.google.com/drive/u/2/folders/1jfaDKoRPlY-aMd6lfSixSr8CUG4qVhS7">Google Drive</a></div>
     </div>
-  </div>
+</div>
+<div id="contact_section">
+    <h2 id="contact_title">Get in Touch</h2>
+    <div id="contact_links"><a id="github_link" class="contact-link" href="https://github.com/tuenallsop">GitHub</a><a id="email_link" class="contact-link" href="mailto:tuenallsop@gmail.com">Email Me</a><a id="linkedin_link" href="https://www.linkedin.com/in/tuenallsop/" class="contact-link">LinkedIn</a></div>
+</div>
+<footer id="footer">Tuen Allsop. All rights reserved.</footer>
+</div>
 
-  <!-- Wave divider -->
-  <div class="absolute -bottom-1 left-0 w-full">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120">
-      <path fill="#0d1117" fill-opacity="1" d="M0,64L60,69.3C120,75,240,85,360,80C480,75,600,53,720,48C840,43,960,53,1080,69.3C1200,85,1320,107,1380,117.3L1440,128L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
-    </svg>
-  </div>
-</section>
 
-    
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="py-20 bg-gradient-to-b from-primary to-secondary relative">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="section-title text-4xl font-bold text-white mb-4">Featured Projects</h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">
-                    Explore my latest projects, showcasing audio soundscape construction and my narrative driven documentary work
-                </p>
-            </div>
-            
-			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Project 1 -->
-                <div class="portfolio-card gradient-border rounded-xl bg-secondary p-0.5">
-                    <div class="h-64 rounded-t-xl overflow-hidden relative">
-                        <iframe class="w-full h-full" src="https://drive.google.com/file/d/1Sa4SigsOZvGKf1UlMdSJmOdaVzZqSXVF/preview" 
-                            frameborder="0" allow="autoplay; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen></iframe>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-white mb-2">Recreating soundscapes project</h3>
-                        <p class="text-gray-400 mb-4">A Reimagining of "Arcane", audio from the ground up</p>
-                        <div class="flex justify-between">
-                            <span class="text-sm bg-gray-800/50 px-3 py-1 rounded-full text-highlight">Audio For Film</span>
-                            <span class="text-sm bg-gray-800/50 px-3 py-1 rounded-full text-accent">Group Work</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 2 -->
-                <div class="portfolio-card gradient-border rounded-xl bg-secondary p-0.5">
-                    <div class="h-64 rounded-t-xl overflow-hidden relative">
-                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/c6pmS5auZmU?rel=0" 
-                            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen></iframe>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-white mb-2">Documentary Work</h3>
-                        <p class="text-gray-400 mb-4">Created a short documentary about the game "Smash Brothers Melee"</p>
-                        <div class="flex justify-between">
-                            <span class="text-sm bg-gray-800/50 px-3 py-1 rounded-full text-highlight">Documentary</span>
-                            <span class="text-sm bg-gray-800/50 px-3 py-1 rounded-full text-accent">Solo Work</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 3 -->
-                <div class="portfolio-card gradient-border rounded-xl bg-secondary p-0.5">
-                    <div class="h-64 rounded-t-xl overflow-hidden relative">
-                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/TDGArsawT_w?rel=0" 
-                            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                            allowfullscreen></iframe>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-white mb-2">Documentary Work</h3>
-                        <p class="text-gray-400 mb-4">A short documentary on homelessness difficulties around the world</p>
-                        <div class="flex justify-between">
-                            <span class="text-sm bg-gray-800/50 px-3 py-1 rounded-full text-highlight">Documentary</span>
-                            <span class="text-sm bg-gray-800/50 px-3 py-1 rounded-full text-accent">Solo Work</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12">
-                <a href="https://drive.google.com/drive/folders/1jfaDKoRPlY-aMd6lfSixSr8CUG4qVhS7?usp=sharing" target="_blank" class="inline-flex items-center text-highlight font-medium hover:text-highlight/80 transition">
-                    View Complete Portfolio
-                    <i class="fas fa-arrow-right ml-2"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-    
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-gradient-to-b from-primary to-black">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div>
-                    <div class="mb-6">
-                        <h3 class="text-lg font-semibold text-accent">About Me</h3>
-                        <h2 class="section-title text-3xl font-bold text-white mt-2 mb-6">Recent Graduate Filmmaker</h2>
-                    </div>
-                    
-                    <p class="text-gray-300 mb-6">
-                        Driven by a passion for digital media, I pursued a degree in Media Production. This has equipped me with hands-on experience across diverse production environments, including short documentaries, audio engineering, and post-production workflows.
-                    
-                    <p class="text-gray-300 mb-8">
-                        I’m proficient in industry-standard tools such as Adobe Premiere Pro, Photoshop, and FL Studio, with practical expertise in video editing, audio production, and graphic design. Currently, I’m expanding my capabilities through DaVinci Resolve and Reaper to deepen my understanding of advanced post-production techniques.	
-     
-                    <div class="flex flex-wrap gap-4">
-                        <span class="px-4 py-2 bg-secondary/50 rounded-lg text-white">Audio Engineering</span>
-                        <span class="px-4 py-2 bg-secondary/50 rounded-lg text-white">Color Grading</span>
-                        <span class="px-4 py-2 bg-secondary/50 rounded-lg text-white">Motion Graphics</span>
-                        <span class="px-4 py-2 bg-secondary/50 rounded-lg text-white">Video Editing</span>
-                    </div>
-                </div>
-                
-                <div class="flex justify-center">
-                    <div class="relative">
-                        <div class="absolute -top-6 -right-6 w-full h-full border-4 border-accent rounded-xl rotate-6"></div>
-                        <div class="relative border-4 border-white rounded-xl overflow-hidden w-80 h-96">
-                            <div class="bg-gray-800 w-full h-full flex items-center justify-center">
-                        <div class="text-center">
-							<div class="rounded-full border-4 border-accent/50 w-32 h-32 flex items-center justify-center mx-auto mb-6">
-								<div class="rounded-full border-4 border-highlight/50 w-28 h-28 flex items-center justify-center overflow-hidden">
-									<img src="photome.jpg" alt="Tuen Allsop" class="w-full h-full object-cover rounded-full">
-										</div>
-                                    </div>
-                                    <h3 class="text-2xl text-white font-semibold">Tuen Allsop</h3>
-                                    <p class="text-highlight">Cinematographer | Editor | Director</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Services Section -->
-    <section id="services" class="py-20 bg-gradient-to-b from-black to-primary">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="section-title text-4xl font-bold text-white mb-4">University Studies</h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">
-                    Core disciplines mastered through rigorous academic training and practical application
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="bg-secondary/70 hover:bg-secondary p-8 rounded-xl transition">
-                    <div class="w-16 h-16 bg-highlight/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-video text-highlight text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Cinematography</h3>
-                    <p class="text-gray-300">
-                        Professional camera work, both in a group and solo, capturing a wide variety of shot types of different stories.
-                    </p>
-                </div>
-                
-                <div class="bg-secondary/70 hover:bg-secondary p-8 rounded-xl transition">
-                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-cut text-accent text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Video Editing</h3>
-                    <p class="text-gray-300">
-                        Developed advanced editing skills through coursework and student film productions.
-                    </p>
-                </div>
-                
-                <div class="bg-secondary/70 hover:bg-secondary p-8 rounded-xl transition">
-                    <div class="w-16 h-16 bg-highlight/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-camera-retro text-highlight text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Analogue and Digital work</h3>
-                    <p class="text-gray-300">
-                        Studied different mediums of videography, both old and new.
-                    </p>
-                </div>
-                
-                <div class="bg-secondary/70 hover:bg-secondary p-8 rounded-xl transition">
-                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fas fa-music text-accent text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Audio Engieneering</h3>
-                    <p class="text-gray-300">
-                        Completed coursework in sound recording, mixing, and post-production techniques.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-gradient-to-b from-primary to-secondary relative">
-        <div class="container mx-auto px-4">
-            <div class="max-w-2xl mx-auto text-center">
-                <h2 class="section-title text-4xl font-bold text-white mb-4">Get In Touch</h2>
-                <p class="text-gray-400 mb-12">
-                    Want to contact me? These are the best possible ways for me to see your message!
-                </p>
-                
-                <div class="bg-secondary/50 rounded-2xl backdrop-blur-sm p-12">
-                    <h3 class="text-gray-300 font-medium mb-8 text-xl">Contact Information</h3>
-                    <div class="space-y-6">
-                        <div class="flex items-center justify-center">
-                            <i class="far fa-envelope text-highlight text-2xl mr-4"></i>
-                            <a href="mailto:tuenallsop@gmail.com" class="text-gray-300 hover:text-highlight transition">tuenallsop@gmail.com</a>
-                        </div>
-						    <div class="flex items-center justify-center">
-                            <i class="far fa-envelope text-highlight text-2xl mr-4"></i>
-                            <a href="mailto:tuenallsop@tutanota.com" class="text-gray-300 hover:text-highlight transition">tuenallsop@tutanota.com</a>
-                        </div>
-                        <div class="flex items-center justify-center">
-                            <i class="fab fa-linkedin text-highlight text-2xl mr-4"></i>
-                            <a href="https://linkedin.com/in/tuenallsop" target="_blank" class="text-gray-300 hover:text-highlight transition">linkedin.com/in/tuenallsop/</a>
-                        </div>
-							<div class="flex items-center justify-center">
-   								 <i class="fab fa-lock text-highlight text-2xl mr-4"></i>
-   								 <a href="#" onclick="copyPGPKey(); return false;" class="text-gray-300 hover:text-highlight transition cursor-pointer">GPG Public Key</a>
-						</div>
 
-						<script>
-						function copyPGPKey() {
-	const pgpKey = `-----BEGIN PGP PUBLIC KEY BLOCK-----
 
-mEkFabhoqRYAAAA/AytlcQHHVLEaACnI9gEeo+2MEqPGFAiWf1lNGQkfzy0syBeh
-0M6H6GobdNSzDxJSWXOd8O3eW5jZE3ulM80AtCR0dWVuYWxsc29wIDx0dWVuYWxs
-c29wQHR1dGFub3RhLmNvbT6IxwUTFgoARyIhBUjBSZ7479V9fIP4h9P37B6s7rjy
-ly1xcgziWTPHiHdPBQJpuGipAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheA
-AAAIXAHIjPOTnk01C3UYqvKxVZEsuukUNS8d3hSY5GlO3LojKMY54NhFIowZu1yA
-aRGNna+H76lu2gD3zJ8AAcdkwa5ndETCjEdvXy0K5K9XsWD+z8G2CFj83Y4uneyl
-be6FMEwI7TsjbfDp8feDaV056W9dXk1nOwC4TAVpuGipEgAAAEIDK2VvAb49kwlq
-vmY2nQiT65PjJJdTIzqf6uxqaK7x5fGhpi9tyi2g3JJJHXXIEm87UGGm/ppJZ5Yl
-nGvj+wMBCgmIrAUYFgoALCIhBUjBSZ7479V9fIP4h9P37B6s7rjyly1xcgziWTPH
-iHdPBQJpuGipAhsMAABH4QHGIh9F7Vkzxmkca3fioJvcaCFfANDQgSZhP8wdAiwd
-fe/nxWsNDU731CaYGNfbLQiWKpsiOAz3sguAAciDnGpXuLRT6N3nOiBO7y2SJaaF
-/Ra/aLyg3pkXXXKGJpfiUtjDUXIbmXpFTD2iat+IhGICku+yLwA=
-=QBSd
------END PGP PUBLIC KEY BLOCK-----
-`;
-    
-    navigator.clipboard.writeText(pgpKey).then(() => {
-        alert("PGP key copied to clipboard!");
-    }).catch(() => {
-        // Fallback for older browsers
-        window.prompt("Copy this PGP key:", pgpKey);
-    });
-}
-</script>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Footer -->
-    <footer class="bg-primary py-12">
-        <div class="container mx-auto px-4">
-            <div class="text-center">
-                
-                <div class="flex flex-wrap justify-center gap-6 mb-8">
-                    <a href="#home" class="text-gray-400 hover:text-white transition">Home</a>
-                    <a href="#portfolio" class="text-gray-400 hover:text-white transition">Portfolio</a>
-                    <a href="#about" class="text-gray-400 hover:text-white transition">About</a>
-                    <a href="#services" class="text-gray-400 hover:text-white transition">University Studies</a>
-                    <a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a>
-                </div>
-                
-                 <p class="text-gray-500 text-sm mb-4">
-                    2025. Tuen Allsop. All rights reserved.
-                </p>
-                <p class="text-gray-600 text-xs">
-    Coded with love <span class="text-red-500">❤️</span> by Tuen Allsop &bull; 
-    <a href="https://github.com/tuenallsop/mywebsite" target="_blank" class="text-highlight hover:underline">
-        Source code available
-    </a>
-</p>
-            </div>
-        </div>
-    </footer>
-    
-    <!-- Back to Top -->
-    <a href="#" id="backToTop" class="fixed bottom-8 right-8 p-3 bg-highlight text-white rounded-full opacity-0 transition-opacity duration-300">
-        <i class="fas fa-arrow-up"></i>
-    </a>
-    
-    <script>
-        // Mobile menu toggle
-        document.getElementById('mobile-menu-button').addEventListener('click', function() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        });
-        
-        // Close mobile menu when clicking links
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById('mobile-menu').classList.add('hidden');
-            });
-        });
-        
-        // Back to top functionality
-        const backToTop = document.getElementById('backToTop');
-        
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 300) {
-                backToTop.classList.remove('opacity-0');
-            } else {
-                backToTop.classList.add('opacity-0');
-            }
-        });
-        
-        backToTop.addEventListener('click', (e) => {
-            e.preventDefault();
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-        
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-    </script>
-</html>
+
+
+
+
+
+</body></html>
